@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+h2 {
+    text-align: center;
+    margin: 25px 0 15px;
+    font-size: 20px;
+}
+.container-float {
+    width: 80%;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #111111;
+}
+.header-float {
+    width: 100%;
+    height: 75px;
+    line-height: 75px;
+    text-align: center;
+    background-color: #73d7f4;
+}
+.middle-float::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+.left-float {
+    float: left;
+    width: 30%;
+    height: 450px;
+    line-height: 450px;
+    text-align: center;
+    background-color: #97f5aa;
+}
+.center-float {
+    float: left;
+    width: 40%;
+    height: 450px;
+    line-height: 450px;
+    text-align: center;
+    background-color: #f7f594;
+}
+.right-float {
+    float: left;
+    width: 30%;
+    height: 450px;
+    line-height: 450px;
+    text-align: center;
+    background-color: #f497f2;
+}
+.footer-float {
+    clear: both;
+    width: 100%;
+    height: 75px;
+    line-height: 75px;
+    text-align: center;
+    background-color: #f7dba7;
+}
+.container-flex {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    max-width: 900px;
+    margin: 0 auto 20px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #111111;
+}
+.header-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 75px;
+    background-color: #73d7f4;
+}
+.middle-flex {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+.left-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    height: 450px;
+    background-color: #97f5aa;
+}
+.center-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    height: 450px;
+    background-color: #f7f594;
+}
+.right-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    height: 450px;
+    background-color: #f497f2;
+}
+.footer-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 75px;
+    background-color: #f7dba7;
+}
